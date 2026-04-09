@@ -1,0 +1,18 @@
+# 策略：「能进库的都进库」——不因 docx/pdf/csv/xlsx/图片/压缩包/模型权重等扩展名而排除。
+# 仅忽略可再生成或无提交价值的缓存、虚拟环境与系统垃圾。
+
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+*.swp
+
+# Word/Office 编辑时产生的临时锁文件（非正式文档内容）
+~$*

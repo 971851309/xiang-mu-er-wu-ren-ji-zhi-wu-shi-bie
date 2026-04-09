@@ -1,0 +1,26 @@
+<annotation>
+	<folder>罂粟花图片</folder>
+	<filename>0188289dd6a12c82f12a9f508809a842.jpg</filename>
+	<path>C:\Users\MSI-CN\Desktop\编程\python\计算机视觉技术\深度学习\训练自己的目标检测模型\学习项目,无人机配套数据爬取工作\罂粟花图片\0188289dd6a12c82f12a9f508809a842.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>370</width>
+		<height>278</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1</xmin>
+			<ymin>19</ymin>
+			<xmax>287</xmax>
+			<ymax>278</ymax>
+		</bndbox>
+	</object>
+</annotation>
